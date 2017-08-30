@@ -15,3 +15,5 @@ var2 = "Python Programming"
 var1[0] # H
 var2[1:5] # "ytho", 小於5個, 無<= 
 ```
+* 線上練習: https://repl.it/
+* 其他教材: http://www.runoob.com/python3/python3-tutorial.html
