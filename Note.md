@@ -9,3 +9,9 @@ b,a = a,b
 ```
 * 一行最長79字元
 * 沒有 overflow: 17**3000, 17的3000次方
+```
+var1 = 'Hello World'
+var2 = "Python Programming"
+var1[0] # H
+var2[1:5] # "ytho", 小於5個, 無<= 
+```
